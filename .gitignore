@@ -1,0 +1,5 @@
+*.exe
+*.o
+*.dat
+attendance.txt
+marks.txt

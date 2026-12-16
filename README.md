@@ -95,7 +95,7 @@ A comprehensive **console-based Student Management System** developed in **C pro
 1. Compile the code:
 
 ```bash
-gcc main.c -o sms
+gcc Project.c -o sms
 ```
 
 2. Run the program:
@@ -112,7 +112,7 @@ gcc main.c -o sms
 
 ```
 📁 Project Folder
- ┣ 📄 main.c
+ ┣ 📄 Project.c
  ┣ 📄 student_records.dat
  ┣ 📄 attendance.txt
  ┣ 📄 marks.txt
